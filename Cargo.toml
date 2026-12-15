@@ -36,9 +36,9 @@ zeroize = "1"
 [target.'cfg(any(windows, target_os = "linux", target_os = "macos"))'.dependencies]
 futures = "0.3"
 netstack-smoltcp = "=0.2.5"
-socket2 = { version = "=0.6.5", features = ["all"] }
+socket2 = { version = "=0.6.7", features = ["all"] }
 smoltcp = { version = "=0.14.0", default-features = false, features = ["std", "medium-ip", "proto-ipv4", "proto-ipv6"] }
-tun = { version = "=0.8.16", features = ["async", "verify_binary_signature"] }
+tun = { version = "=0.8.17", features = ["async", "verify_binary_signature"] }
 
 [target.'cfg(unix)'.dependencies]
 libc = "0.2"
